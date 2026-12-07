@@ -9,8 +9,8 @@ import { Component } from '@angular/core';
 })
 export class Products {
   products = [
-    { name: 'Computer', price: 3000, selected: true },
-    { name: 'Printer', price: 2500, selected: false },
-    { name: 'Smart phone', price: 6500, selected: true },
+    { id: 1, name: 'Computer', price: 3000, selected: true },
+    { id: 2, name: 'Printer', price: 2500, selected: false },
+    { id: 3, name: 'Smart phone', price: 6500, selected: true },
   ];
 }
