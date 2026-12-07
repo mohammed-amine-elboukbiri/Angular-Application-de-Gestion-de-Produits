@@ -5,6 +5,12 @@ import { Component } from '@angular/core';
   imports: [],
   templateUrl: './products.html',
   styleUrl: './products.css',
-  standalone: true
+  standalone: true,
 })
-export class Products {}
+export class Products {
+  products = [
+    { name: 'Computer', price: 3000, selected: true },
+    { name: 'Printer', price: 2500, selected: false },
+    { name: 'Smart phone', price: 6500, selected: true },
+  ];
+}
