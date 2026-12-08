@@ -10,7 +10,7 @@ import { Component, OnInit } from '@angular/core';
 export class Products implements OnInit {
   products: any;
 
-  constructor() {}
+  constructor(private productService : ProductService) {}
 
   ngOnInit() {
 
