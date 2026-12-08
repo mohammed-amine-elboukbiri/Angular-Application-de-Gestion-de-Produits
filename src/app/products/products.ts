@@ -8,7 +8,7 @@ import { Component, OnInit } from '@angular/core';
   standalone: true,
 })
 export class Products implements OnInit {
-  products!: Array<any>;
+  products: any;
 
   constructor() {}
 
@@ -18,6 +18,13 @@ export class Products implements OnInit {
       { id: 2, name: 'Printer', price: 2500, selected: false },
       { id: 3, name: 'Smart phone', price: 6500, selected: true },
     ];
+  }
+
+  handleDelete(product: any) {
+    let v = confirm('vous ete sure de supprimer ?');
+    if (v==true) {
+      this.products= this.products.filter((p: any) => p.id != product.id);
+    }
   }
 }
 
