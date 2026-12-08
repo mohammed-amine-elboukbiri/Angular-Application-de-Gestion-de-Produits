@@ -1,59 +1,82 @@
-# FirstAngApp
+# 🛍️ Application de Gestion de Produits – Angular 21
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.32.
+## 📌 Présentation du projet
 
-## Development server
+Ce projet consiste à développer une application web dynamique de gestion d'un catalogue de produits en utilisant **Angular 19**.
 
-To start a local development server, run:
+L'objectif est de mettre en pratique les concepts fondamentaux d'Angular 21, notamment l'architecture Standalone, le routage, les services, l'injection de dépendances et les nouvelles syntaxes de contrôle de flux.
 
-```bash
-ng serve
-```
+L'application propose une interface moderne et responsive permettant de consulter et de gérer un catalogue de produits.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🎯 Objectifs pédagogiques
 
-## Code scaffolding
+Ce projet vise à maîtriser les compétences suivantes :
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- **Architecture Standalone :** Initialiser et structurer une application Angular 21 sans utiliser les NgModules.
+- **Intégration UI :** Configurer Bootstrap 5 et Bootstrap Icons pour créer une interface moderne et responsive.
+- **Routage et navigation :** Mettre en place la navigation entre les différentes pages avec `routerLink` et `<router-outlet>`.
+- **Syntaxe de template Angular 21 :** Utiliser les nouveaux blocs de contrôle de flux `@if`, `@else` et `@for`.
+- **Services Angular :** Centraliser la logique métier et la gestion des données dans des services.
+- **Injection de dépendances :** Utiliser le mécanisme d'injection de dépendances d'Angular pour partager les services entre les composants.
 
-```bash
-ng generate component component-name
-```
+## 🛠️ Technologies utilisées
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+| Technologie | Description |
+|---|---|
+| Angular 21 | Framework frontend |
+| TypeScript | Langage de programmation |
+| HTML5 | Structure des pages |
+| CSS3 | Mise en forme |
+| Bootstrap 5 | Framework CSS |
+| Bootstrap Icons | Bibliothèque d'icônes |
+| Node.js | Environnement d'exécution |
+| npm | Gestionnaire de dépendances |
 
-```bash
-ng generate --help
-```
+## 📂 Structure du projet
 
-## Building
+<img width="402" height="859" alt="Screenshot 2026-12-08 at 11 34 12" src="https://github.com/user-attachments/assets/608b607f-2f9b-49f2-b345-8f604a6c22b9" />
 
-To build the project run:
 
-```bash
-ng build
-```
+## ⚙️ Images d'exécution
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Image 1:
 
-## Running unit tests
+<img width="717" height="247" alt="Screenshot 2026-12-08 at 11 25 53" src="https://github.com/user-attachments/assets/5cd72287-10b0-4c98-a68c-f692753eabb2" />
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
 
-```bash
-ng test
-```
+### Image 2:
 
-## Running end-to-end tests
+<img width="1327" height="369" alt="Screenshot 2026-12-08 at 11 26 09" src="https://github.com/user-attachments/assets/8fd2c451-8f2a-4bec-9df4-25e0950b1b1d" />
 
-For end-to-end (e2e) testing, run:
 
-```bash
-ng e2e
-```
+### Image 3:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+<img width="1365" height="372" alt="Screenshot 2026-12-08 at 11 26 27" src="https://github.com/user-attachments/assets/c6a767a2-dab3-4596-a2f3-2e941e28b03b" />
 
-## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 🚀 Fonctionnalités et concepts développés
+
+- Création d'une application Angular 19 avec Standalone Components.
+- Configuration de Bootstrap 5 et Bootstrap Icons.
+- Organisation du projet en composants, services et modèles.
+- Mise en place de la navigation avec Angular Router.
+- Utilisation de `routerLink` pour naviguer entre les pages.
+- Utilisation de `<router-outlet>` pour afficher les composants selon la route.
+- Manipulation des données dans les templates avec `@if`, `@else` et `@for`.
+- Création d'un service de gestion des produits.
+- Injection du service dans les composants.
+- Gestion centralisée des données du catalogue.
+
+## 📚 Concepts Angular à retenir
+
+| Concept | Rôle |
+|---|---|
+| Standalone Components | Créer des composants sans NgModule |
+| RouterLink | Naviguer entre les routes |
+| RouterOutlet | Afficher le composant associé à une route |
+| @if | Afficher conditionnellement un élément |
+| @else | Définir une alternative |
+| @for | Parcourir une collection de données |
+| Service | Centraliser la logique métier |
+| Dependency Injection | Injecter les dépendances nécessaires |
+
